@@ -1,5 +1,17 @@
 {
-  "Office": null,
-  "StationB": null,
-  "StationC": null
+  "Office": {
+    "version": "1.0.0",
+    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/Office-Update-1.0.0.zip",
+    "sha256": "c8934bc5b927154cfd5c9d09df2ec91b04d3ffa6c0bb99019135162d7af4bb4d"
+  },
+  "StationB": {
+    "version": "1.0.0",
+    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/StationB-Update-1.0.0.zip",
+    "sha256": "7afaa6c9412b1c5a70c9b7f7e695ff12c005559184e075ddaa55ea39e8cafbe5"
+  },
+  "StationC": {
+    "version": "1.0.0",
+    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/StationC-Update-1.0.0.zip",
+    "sha256": "6557aab3d458698934760a825cdacd0a334762dd8c9b3bdce31cd0de0357bdd1"
+  }
 }
