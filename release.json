@@ -5,13 +5,13 @@
     "sha256": "3eacf183738b807708df8ce92c3b146b39f840274689970c8cae14a27b15464c"
   },
   "StationB": {
-    "version": "1.0.4",
-    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/releases/download/v1.0.4/StationB-Update-1.0.4.zip",
-    "sha256": "eb1ad08a9c93ba91bc6f4b37359e9f72ea664adc3019ce63abae597e08015772"
+    "version": "1.0.5",
+    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/updates/StationB-Update-1.0.5.zip",
+    "sha256": "c94bf0a77f11041a11e7a9b6492b27c755017d4fb8755ef6adf446738cb89230"
   },
   "StationC": {
-    "version": "1.0.4",
-    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/releases/download/v1.0.4/StationC-Update-1.0.4.zip",
-    "sha256": "b4bfae02d726251bc5abbdb044ff98be6d81a35fb847108a5eba04622f02b125"
+    "version": "1.0.5",
+    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/updates/StationC-Update-1.0.5.zip",
+    "sha256": "f16babd3265b4015e80914bdc7a1a9b88838638a5c79dc8b742645eb86c532a6"
   }
 }
