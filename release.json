@@ -1,5 +1,9 @@
 {
-  "Office": null,
+  "Office": {
+    "version": "1.0.5",
+    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/updates/Office-Update-1.0.5.zip",
+    "sha256": "b2082b478c5d8b4c16525b6e0e12f22455fb98cf3dbd814d069f8055d63617b8"
+  },
   "StationB": {
     "version": "1.0.4",
     "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/releases/download/v1.0.4/StationB-Update-1.0.4.zip",
