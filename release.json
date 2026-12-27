@@ -1,17 +1,22 @@
 {
-  "Office": {
-    "version": "1.0.7",
-    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/updates/Office-Update-1.0.7.zip",
-    "sha256": "3eacf183738b807708df8ce92c3b146b39f840274689970c8cae14a27b15464c"
-  },
-  "StationB": {
-    "version": "1.0.6",
-    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/updates/StationB-Update-1.0.6.zip",
-    "sha256": "12d05855ccd069ec60f3fb8dbde0c5cb70529a5f522a46c9d7557adc3a0f560a"
-  },
-  "StationC": {
-    "version": "1.0.6",
-    "url": "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/updates/StationC-Update-1.0.6.zip",
-    "sha256": "6e233a616c23409afdeef42420a28e44f07ad8e9d800ba9756a8fe9ad37a57a8"
-  }
+    "Office":  {
+                   "version":  "1.0.7",
+                   "url":  "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/updates/Office-Update-1.0.7.zip",
+                   "sha256":  "3eacf183738b807708df8ce92c3b146b39f840274689970c8cae14a27b15464c"
+               },
+    "StationB":  {
+                     "version":  "1.0.6",
+                     "url":  "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/updates/StationB-Update-1.0.6.zip",
+                     "sha256":  "12d05855ccd069ec60f3fb8dbde0c5cb70529a5f522a46c9d7557adc3a0f560a"
+                 },
+    "StationC":  {
+                     "version":  "1.0.6",
+                     "url":  "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/updates/StationC-Update-1.0.6.zip",
+                     "sha256":  "6e233a616c23409afdeef42420a28e44f07ad8e9d800ba9756a8fe9ad37a57a8"
+                 },
+    "StationZ":  {
+                     "version":  "2.0.3",
+                     "url":  "https://github.com/tk4xxworkbuzz-blip/office-camera-updates/raw/refs/heads/main/updates/StationZ-Update-2.0.3.zip",
+                     "sha256":  "6cce844530b0268dfa2f784463e50361dc1d97aade0950e55cac144c2df6bb84"
+                 }
 }
